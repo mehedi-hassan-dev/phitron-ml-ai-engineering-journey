@@ -29,3 +29,6 @@ Thumbs.db
 
 # Python testing/cache
 .pytest_cache/
+
+# ignore dataset
+all_datasets
